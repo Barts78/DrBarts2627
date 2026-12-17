@@ -86,7 +86,8 @@ base_dir <- "."
 exclude_dirs <- c(
   "Images", "images", "bigrams", "data", "Data", "R", "scripts",
   "_extensions", "_site", "_cache", "_freeze",
-  "index_files", "site_libs"
+  "index_files", "site_libs",
+  "LCMD 1"   # redirect only: the QF dashboard moved to "LCMD QF" (old link in a 17 Dec post)
 )
 
 # Get subdirectories (sections)
