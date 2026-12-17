@@ -84,7 +84,7 @@ stage_rank <- function(x) {
     str_detect(x, regex("\\bR\\s*\\d+", ignore_case = TRUE)) ~ 1,
     str_detect(x, regex("\\bQF\\b", ignore_case = TRUE)) ~ 2,
     str_detect(x, regex("\\bSF\\b", ignore_case = TRUE)) ~ 3,
-    str_detect(x, regex("\\bF\\b",  ignore_case = TRUE)) ~ 4,
+    str_detect(x, regex("\\b(F|Final)\\b", ignore_case = TRUE)) ~ 4,
     TRUE ~ 0
   )
 }
@@ -235,6 +235,9 @@ make_subtitle <- function(folder) {
     return(s)
   }
   if (!is.na(md_num)) return(paste0("Matchday ", md_num))
+  if (str_detect(folder, regex("\\bQF\\b", ignore_case = TRUE))) return("Quarter-final")
+  if (str_detect(folder, regex("\\bSF\\b", ignore_case = TRUE))) return("Semi-final")
+  if (str_detect(folder, regex("\\bFinal\\b", ignore_case = TRUE))) return("Final")
   "Browse dashboards & visuals"
 }
 
