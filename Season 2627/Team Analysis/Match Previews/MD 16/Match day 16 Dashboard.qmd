@@ -14276,7 +14276,7 @@ Awayaverage_DefepvNZFTU <- Awayaverage_DefepvNZFTU %>%
 ### Home {.tabset}
 ```{r}
 #| label: Home Successful Def EPV and Events Heat Map
-#| title: Successful EPV and Events Heat Map
+#| title: Successful + events
 #| fig-width: 4
 #| fig-height: 3.6
 #| fig-dpi: 200
@@ -14315,7 +14315,7 @@ DefEPVHeatMapplotFTS
 
 ```{r}
 #| label: Home Unsuccessful Def EPV and Events Heat Map
-#| title: Unsuccessful EPV and Events Heat Map FT
+#| title: Unsuccessful + events
 #| fig-width: 4
 #| fig-height: 3.6
 #| fig-dpi: 200
@@ -14353,7 +14353,7 @@ DefEPVHeatMapplotFTU
 
 ```{r}
 #| label: Home Successful Def EPV Heat Map FT
-#| title: Successful EPV Def Heat Map
+#| title: Successful
 #| fig-width: 4
 #| fig-height: 3.6
 #| fig-dpi: 200
@@ -14416,7 +14416,7 @@ DefEPVHeatMapplotFTS
 
 ```{r}
 #| label: Home Unsuccessful Def EPV Heat Map FT
-#| title: Unsuccessful EPV Def Heat Map
+#| title: Unsuccessful
 #| fig-width: 4
 #| fig-height: 3.6
 #| fig-dpi: 200
@@ -14477,7 +14477,7 @@ DefEPVHeatMapplotFTU
 ### Away {.tabset}
 ```{r}
 #| label: Away Successful Def EPV and Events Heat Map FT
-#| title: Successful EPV and events Heat Map
+#| title: Successful + events
 #| fig-width: 4
 #| fig-height: 3.6
 #| fig-dpi: 200
@@ -14531,7 +14531,7 @@ AwayDefEPVHeatMapplotFTS
 
 ```{r}
 #| label: Away Unsuccessful Def EPV and Events Heat Map FT
-#| title: Unsuccessful EPV and Events Heat Map
+#| title: Unsuccessful + events
 #| fig-width: 4
 #| fig-height: 3.6
 #| fig-dpi: 200
@@ -14595,7 +14595,7 @@ AwayDefEPVHeatMapplotFTU
 ```
 ```{r}
 #| label: Away Successful Def EPV Heat Map FT
-#| title: Successful Def EPV Heat Map
+#| title: Successful
 #| fig-width: 4
 #| fig-height: 3.6
 #| fig-dpi: 200
@@ -14651,7 +14651,7 @@ AwayDefEPVHeatMapplotFTS
 
 ```{r}
 #| label: Away Unsuccessful Def EPV Heat Map FT
-#| title: Unsuccessful Def EPV Heat Map
+#| title: Unsuccessful
 #| fig-width: 4
 #| fig-height: 3.6
 #| fig-dpi: 200
