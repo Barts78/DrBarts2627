@@ -31,14 +31,14 @@ format:
             color: #1A1A1A !important; }
           </style>
 params:
-  home: "Hull"
-  away: "Tottenham"
-  date: "14-12-2026"          # must match the date in the processed file names
+  home: "Man City"
+  away: "Hull"
+  date: "19-12-2026"          # must match the date in the processed file names
   comp: "EPL"                  # folder prefix: "CL" -> "CL Games", "CL Players"
   comp_name: "Premier League"
   season: "2627"
   database: ""                # "" = worked out from comp + season
-  focus_team: "Tottenham"     # team the season database is built around
+  focus_team: "Hull"     # team the season database is built around
   hmom: ""                    # man of the match (home), "" = hide card
   amom: ""                    # man of the match (away), "" = hide card
 ---
